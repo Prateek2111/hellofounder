@@ -2,6 +2,9 @@
 
 **Hello Founder** is a Mapped-style AI outreach platform built for connecting with **Indian startup founders**. Users sign in with Google, upload their PDF resume (stored on Cloudinary and parsed for skills, education, and experience), get ranked matches against a curated Supabase database of Indian startup founders, review/edit personalized cold emails, send test emails automatically via the Gmail API, and track replies.
 
+### Demo Video (Proof of Working App)
+- [Watch Hello Founder Demo Video](https://photos.app.goo.gl/uxWbkggdaMSCRTtw7)
+
 ---
 
 ## Key Features
