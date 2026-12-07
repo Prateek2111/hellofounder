@@ -1,0 +1,10 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="32" height="32" rx="8" fill="#0A101D"/>
+  <path d="M18.6 7.4C18.6 6.52 17.88 5.8 17 5.8C16.12 5.8 15.4 6.52 15.4 7.4V14.4H14.4V6.2C14.4 5.32 13.68 4.6 12.8 4.6C11.92 4.6 11.2 5.32 11.2 6.2V14.8H10.2V8.6C10.2 7.72 9.48 7 8.6 7C7.72 7 7 7.72 7 8.6V17.6C7 22.24 10.76 26 15.4 26H16.8C21.1 26 24.6 22.5 24.6 18.2V11.8C24.6 10.92 23.88 10.2 23 10.2C22.12 10.2 21.4 10.92 21.4 11.8V15.4H20.4V8.8C20.4 7.92 19.68 7.2 18.8 7.2L18.6 7.4Z" fill="url(#hf_grad)"/>
+  <defs>
+    <linearGradient id="hf_grad" x1="7" y1="4.6" x2="24.6" y2="26" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE0D3"/>
+      <stop offset="1" stop-color="#FF9FB2"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,32 @@
+[
+  {
+    "domain": "razorpay.com",
+    "checkedAt": "2026-12-06",
+    "mx": [],
+    "status": "DNS lookup failed; mailbox unverified"
+  },
+  {
+    "domain": "zerodha.com",
+    "checkedAt": "2026-12-06",
+    "mx": [],
+    "status": "DNS lookup failed; mailbox unverified"
+  },
+  {
+    "domain": "pw.live",
+    "checkedAt": "2026-12-06",
+    "mx": [],
+    "status": "DNS lookup failed; mailbox unverified"
+  },
+  {
+    "domain": "lenskart.com",
+    "checkedAt": "2026-12-06",
+    "mx": [],
+    "status": "DNS lookup failed; mailbox unverified"
+  },
+  {
+    "domain": "cashfree.com",
+    "checkedAt": "2026-12-06",
+    "mx": [],
+    "status": "DNS lookup failed; mailbox unverified"
+  }
+]
